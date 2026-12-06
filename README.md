@@ -32,7 +32,7 @@ A desktop ATM simulator built with **Python + Tkinter**, with a full **Hindi + E
 Requires **Python 3.8+** (Tkinter comes bundled with Python).
 
 ```bash
-git clone https://github.com/<your-username>/iit-patna-atm-simulator.git
+git clone https://github.com/yashvijay08/iit-patna-atm-simulator.git
 cd iit-patna-atm-simulator
 python atm.py
 ```
@@ -74,7 +74,7 @@ The executable will appear in the `dist/` folder.
 
 ## 👨‍💻 Author
 
-**Vijay Kumar**, B.Tech (Hybrid UG, Computer Science & Data Analytics), IIT Patna
+**Vijay Kumar**, BS (Hybrid UG, Computer Science & Data Analytics), IIT Patna
 
 If you like this project, please give it a ⭐, it really helps!
 
