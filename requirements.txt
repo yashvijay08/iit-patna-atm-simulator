@@ -1,0 +1,1 @@
+# No external dependencies. Tkinter ships with Python (3.8+).
